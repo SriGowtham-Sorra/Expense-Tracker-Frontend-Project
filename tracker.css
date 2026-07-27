@@ -1,0 +1,93 @@
+body
+{
+    font-family: "Comfortaa", sans-serif;
+}
+.header
+{
+    background: #476EF7;
+    color: white;
+    padding-left: 25px;
+    font-size: x-large;
+}
+.form
+{
+    display: flex;
+    border: 1px black solid;
+    justify-content: space-around;
+    width: 95%;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px #476EF7;
+    margin-top: 15px;
+    padding: 25px 0px;
+}
+
+.form-floating
+{
+
+}
+
+#add-button
+{
+    background: #476EF7;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: x-large;
+    font-weight: 600;
+    color: white;
+}
+.inputs
+{
+    width: 30%;
+}
+.cards
+{
+    display: flex;
+    width: 95%;
+    margin: auto;
+    justify-content: space-between;
+}
+.card
+{
+  background-color: #476EF7;
+  height: 150px;
+
+}
+.card-body
+{
+    color: white;
+}
+
+.transaction-table
+{
+    border: 1px black solid;
+    width: 95%;
+    margin: auto;
+    border-radius: 2%;
+    overflow: hidden;
+    font-weight: 700;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+    padding: 0px;
+}
+#header
+{
+  background-color: #476EF7;
+  padding: 15px 0px;
+
+}
+
+#header th
+{
+    padding: 15px 10px;
+    color: white;
+
+}
+.delete button
+{
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: white;
+}
